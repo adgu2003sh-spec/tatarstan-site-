@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Иллюстрация к празднику Сабантуй: поле, шест с полотенцами и плуг">
+<rect width="600" height="360" fill="#9fd6f2"/><circle cx="490" cy="70" r="38" fill="#ffe08a"/>
+<path d="M0 230 Q150 190 300 225 T600 215 V360 H0Z" fill="#4cae6f"/><path d="M0 290 Q200 260 400 290 T600 280 V360 H0Z" fill="#2f8a52"/>
+<rect x="296" y="60" width="8" height="210" fill="#7a4b24"/>
+<g><path d="M304 70 h70 v18 h-70z" fill="#c8102e"/><path d="M304 98 h60 v18 h-60z" fill="#fff" stroke="#1a7f4b"/><path d="M304 126 h66 v18 h-66z" fill="#1a7f4b"/><path d="M296 80 h-60 v18 h60z" fill="#fff" stroke="#c8102e"/><path d="M296 108 h66 v0z" fill="none"/></g>
+<g stroke="#4a3320" stroke-width="7" fill="none" stroke-linecap="round"><path d="M110 300 L190 250 L240 258"/><path d="M190 250 L215 215"/><path d="M110 300 L90 318"/></g>
+<g fill="#4a3320"><path d="M240 258 l28 14 l-34 6z"/></g>
+</svg>
