@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Иллюстрация: тюбетей и калфак с вышивкой">
+<rect width="600" height="360" fill="#eef7f1"/>
+<g><path d="M80 250 Q80 120 190 120 Q300 120 300 250Z" fill="#1a7f4b"/><path d="M80 250 H300 V275 H80Z" fill="#c8102e"/><g fill="#f2c14e"><path d="M190 140 l12 30 l-12 -8 l-12 8z"/><path d="M130 175 l10 26 l-10 -7 l-10 7z"/><path d="M250 175 l10 26 l-10 -7 l-10 7z"/><circle cx="190" cy="215" r="9"/><circle cx="140" cy="235" r="6"/><circle cx="240" cy="235" r="6"/></g></g>
+<g><path d="M360 270 L380 120 Q450 80 520 120 L540 270Z" fill="#c8102e"/><path d="M380 120 Q450 80 520 120 L515 150 Q450 115 385 150Z" fill="#f2c14e"/><g fill="#fff"><circle cx="415" cy="200" r="7"/><circle cx="450" cy="215" r="7"/><circle cx="485" cy="200" r="7"/><circle cx="430" cy="245" r="6"/><circle cx="470" cy="245" r="6"/></g><path d="M370 270 H530" stroke="#f2c14e" stroke-width="8"/></g>
+</svg>
