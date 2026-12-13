@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Иллюстрация: чак-чак на блюде">
-<rect width="600" height="360" fill="#f6efe2"/>
-<ellipse cx="300" cy="290" rx="230" ry="42" fill="#fff" stroke="#c8102e" stroke-width="6"/>
-<ellipse cx="300" cy="286" rx="170" ry="26" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-dasharray="10 8"/>
-<path d="M130 280 Q150 120 300 70 Q450 120 470 280 Q300 320 130 280Z" fill="#e0a526"/>
-<g fill="#f2c14e"><rect x="200" y="200" width="22" height="9" rx="4" transform="rotate(20 200 200)"/><rect x="250" y="160" width="22" height="9" rx="4" transform="rotate(-30 250 160)"/><rect x="310" y="130" width="22" height="9" rx="4" transform="rotate(40 310 130)"/><rect x="340" y="200" width="22" height="9" rx="4" transform="rotate(-15 340 200)"/><rect x="270" y="230" width="22" height="9" rx="4" transform="rotate(60 270 230)"/><rect x="390" y="240" width="22" height="9" rx="4" transform="rotate(10 390 240)"/><rect x="170" y="250" width="22" height="9" rx="4" transform="rotate(-40 170 250)"/><rect x="300" y="90" width="22" height="9" rx="4" transform="rotate(25 300 90)"/></g>
-</svg>
