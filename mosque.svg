@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Иллюстрация: мечеть Кул Шариф с четырьмя минаретами">
-<rect width="600" height="360" fill="#bfe2f5"/><rect y="300" width="600" height="60" fill="#8ccf9f"/>
-<rect x="190" y="200" width="220" height="100" fill="#f4f1ea"/><path d="M215 200 Q300 90 385 200Z" fill="#3a8fd0"/><rect x="298" y="66" width="4" height="30" fill="#d4a017"/>
-<g fill="#f4f1ea"><rect x="140" y="110" width="22" height="190"/><rect x="438" y="110" width="22" height="190"/><rect x="170" y="140" width="18" height="160"/><rect x="412" y="140" width="18" height="160"/></g>
-<g fill="#3a8fd0"><polygon points="140,110 162,110 151,50"/><polygon points="438,110 460,110 449,50"/><polygon points="170,140 188,140 179,100"/><polygon points="412,140 430,140 421,100"/></g>
-<g fill="#2a6aa0"><rect x="230" y="230" width="22" height="50" rx="11"/><rect x="289" y="230" width="22" height="50" rx="11"/><rect x="348" y="230" width="22" height="50" rx="11"/></g>
-</svg>
