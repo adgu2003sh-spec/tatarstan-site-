@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная — Культура и традиции Татарстана</title>
+<meta name="description" content="Учебный сайт о культуре и традициях Татарстана: история Казани, праздники, кухня, костюм, достопримечательности.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Татарстан: культура и традиции</div><nav aria-label="Основное меню"><ul><li><a href="index.html" class="active" aria-current="page">Главная</a></li><li><a href="history.html">История Казани</a></li><li><a href="holidays.html">Праздники</a></li><li><a href="cuisine.html">Кухня</a></li><li><a href="costume.html">Костюм и ремёсла</a></li><li><a href="sights.html">Достопримечательности</a></li></ul></nav></div></header>
+<main class="wrap">
+
+<h1>Добро пожаловать в Татарстан</h1>
+<figure><img src="img/hero.svg" alt="Силуэт Казанского Кремля: мечеть Кул Шариф и башня Сююмбике" width="1200" height="420">
+<figcaption>Казанский Кремль — символ столицы Республики Татарстан (схематичный рисунок).</figcaption></figure>
+<p>Татарстан расположен в центре европейской части России, на слиянии Волги и Камы. Здесь на протяжении веков рядом жили и общались люди разных народов и религий, поэтому культура республики соединила в себе тюркские, исламские, славянские и европейские черты. Этот сайт — небольшой путеводитель по традициям татарского народа и города Казани.</p>
+<p>Татарский и русский — государственные языки Республики Татарстан. Столица республики — Казань.</p>
+<h2>Разделы сайта</h2>
+<div class="grid">
+<div class="card"><h3>История Казани</h3><p>От Волжской Булгарии до современного мегаполиса.</p><a href="history.html">Читать →</a></div>
+<div class="card"><h3>Праздники</h3><p>Сабантуй, Ураза-байрам, Курбан-байрам, Нардуган.</p><a href="holidays.html">Читать →</a></div>
+<div class="card"><h3>Кухня</h3><p>Чак-чак, эчпочмак, губадия и татарское чаепитие.</p><a href="cuisine.html">Читать →</a></div>
+<div class="card"><h3>Костюм и ремёсла</h3><p>Тюбетей, калфак, золотное шитьё, кожаная мозаика.</p><a href="costume.html">Читать →</a></div>
+<div class="card"><h3>Достопримечательности</h3><p>Кремль, Кул Шариф, Свияжск и Болгар.</p><a href="sights.html">Читать →</a></div>
+</div>
+<figure><img src="img/tulip.svg" alt="Орнамент с тюльпанами" width="600" height="360" style="max-width:420px">
+<figcaption>Тюльпан — один из самых узнаваемых мотивов татарского орнамента.</figcaption></figure>
+
+<div class="pager"><span></span><a href="history.html">История Казани →</a></div>
+</main>
+<footer><div class="wrap">Учебный сайт, лабораторная работа №7. Иллюстрации — авторские схематичные рисунки (SVG).
+<span id="lt"></span> · <a href="index.html">Главная</a></div></footer>
+<script>
+window.addEventListener("load",function(){setTimeout(function(){
+ try{var n=performance.getEntriesByType("navigation")[0];
+ var t=Math.round(n.loadEventEnd-n.startTime);
+ document.getElementById("lt").textContent="· Загрузка этой страницы: "+t+" мс";}catch(e){}
+},0)});
+</script>
+</body>
+</html>
