@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Иллюстрация: Волга и берег с городом">
-<rect width="600" height="360" fill="#cfe9f7"/><circle cx="110" cy="80" r="34" fill="#ffe08a"/>
-<path d="M0 200 Q150 170 300 200 T600 190 V360 H0Z" fill="#3b7fb8"/>
-<path d="M0 230 Q150 210 300 235 T600 225" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><path d="M0 270 Q150 250 300 275 T600 265" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/>
-<path d="M0 200 Q150 170 300 200 T600 190 V150 H0Z" fill="#4cae6f"/>
-<g fill="#e9dcc3"><rect x="380" y="110" width="40" height="70"/><rect x="430" y="90" width="30" height="90"/><rect x="470" y="125" width="50" height="55"/></g><g fill="#b5483a"><polygon points="380,110 420,110 400,80"/><polygon points="430,90 460,90 445,60"/><polygon points="470,125 520,125 495,98"/></g>
-<g><path d="M150 250 h90 l-14 22 h-62z" fill="#7a4b24"/><rect x="194" y="200" width="3" height="50" fill="#555"/><polygon points="197,205 197,245 235,245" fill="#fff" stroke="#c8102e"/></g>
-</svg>
